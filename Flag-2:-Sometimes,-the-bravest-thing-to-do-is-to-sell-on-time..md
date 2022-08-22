@@ -1,0 +1,1 @@
+# Sometimes, the bravest thing to do is to sell on time
