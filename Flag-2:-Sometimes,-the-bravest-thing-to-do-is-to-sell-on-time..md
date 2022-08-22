@@ -4,3 +4,5 @@
 
 # Answer
 You need to change the Date on your computer to a Friday. The day Paul recommends to sell Crypto on!
+
+`flag{236e1c853082b851aa54d96b9ce8a0b9}` should equal `timetosell`
